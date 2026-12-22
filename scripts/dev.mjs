@@ -5,7 +5,7 @@ const ctx = await context({
   bundle: true,
   sourcemap: true,
   outfile: 'Asset/dist/app.js',
-  loader: { '.jsx': 'jsx' },
+  loader: { '.jsx': 'jsx', '.woff2': 'file' },
   jsx: 'automatic',
   target: ['es2020'],
   define: { 'process.env.NODE_ENV': '"development"' }

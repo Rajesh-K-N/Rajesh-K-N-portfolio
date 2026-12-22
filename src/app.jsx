@@ -1,13 +1,27 @@
 import React, { useState, useEffect, useRef, useContext, createContext } from 'react';
 import { createRoot } from 'react-dom/client';
 import { motion, AnimatePresence, MotionConfig, useScroll, useTransform, useSpring, useReducedMotion, useMotionValueEvent, useAnimationFrame, useInView } from 'framer-motion';
-import { ArrowUpRight, ArrowDown, ArrowRight, Play, X, Menu, Mail, Phone, MapPin, Download, Pause, Search, Plus, Minus, ChevronLeft, ChevronRight, ExternalLink, Sparkles, Github, Linkedin } from 'lucide-react';
+import { ArrowUpRight, ArrowDown, ArrowRight, Play, X, Menu, Mail, Phone, MapPin, Download, Pause, Search, Plus, Minus, ChevronLeft, ChevronRight, ExternalLink, Github, Linkedin } from 'lucide-react';
 import archive from './data/projects.json';
 import brands from './data/brands.json';
 import './styles.css';
 
 const MotionContext = createContext(true);
 const EASE = [0.22, 1, 0.36, 1];
+
+function sanitizeEmbedId(id, type) {
+  if (!id) return '';
+  if (type === 'youtube') {
+    const match = id.match(/^[a-zA-Z0-9_-]{11}$/);
+    return match ? id : '';
+  }
+  if (type === 'drive') {
+    const match = id.match(/^[a-zA-Z0-9_-]{25,}$/);
+    return match ? id : '';
+  }
+  return id;
+}
+
 const categories = ['All', 'Websites', 'Commercial', 'Backend', 'Full Stack'];
 const featured = ['SHYAM: WOMEN\'S HEALTH TRACKER', 'CHARITRA: GAMIFIED READING APP', 'FULL STACK ARCHITECTURE'].map(key => archive.find(p => p.media === key || p.title === key)).filter(Boolean);
 const experiences = [
@@ -77,19 +91,10 @@ function Header({ enabled, onToggle }) {
     window.addEventListener('keydown', onKey); return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  const runSwarmRebuild = () => {
-    if (document.getElementById('swarm-play-script')) return;
-    const s = document.createElement('script');
-    s.id = 'swarm-play-script';
-    s.src = 'https://www.duingzforge.site/kit/portfolio/swarm-play.js';
-    document.head.appendChild(s);
-  };
-
   return <header className="site-header">
     <a className="wordmark" href="#home" aria-label="Rajesh, home">RAJESH<span>®</span></a>
     <nav className="desktop-nav" aria-label="Main navigation">{[['portfolio', 'Work'], ['awards', 'Awards'], ['about', 'About'], ['experience', 'Journey'], ['contact', 'Contact']].map(([id, label]) => <a key={id} href={`#${id}`} className={active === id ? 'active' : ''}>{label}</a>)}</nav>
     <div className="header-actions">
-      <button className="swarm-toggle" onClick={runSwarmRebuild} title="Run Swarm Rebuild animation" aria-label="Swarm Rebuild"><Sparkles size={13} /><span>Swarm Rebuild</span></button>
       <button className="motion-toggle" onClick={onToggle} aria-label={enabled ? 'Pause animation' : 'Enable animation'} aria-pressed={!enabled}>{enabled ? <Pause size={13} /> : <Play size={13} />}<span>Motion {enabled ? 'on' : 'off'}</span></button>
       <a className="header-contact" href="#contact">Let's talk <ArrowUpRight size={16} /></a>
       <button className="menu-toggle icon-button" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? 'Close menu' : 'Open menu'}>{open ? <X /> : <Menu />}</button>
@@ -272,7 +277,10 @@ function Contact({ onProject }) {
   const send = e => {
     e.preventDefault();
     const data = new FormData(e.currentTarget);
-    const text = `Hello Rajesh, I'm ${data.get('name')}.\n\nProject Type: ${data.get('type')}\n${data.get('message')}`;
+    const name = data.get('name')?.slice(0, 100).replace(/[<>]/g, '') || '';
+    const type = data.get('type')?.slice(0, 50).replace(/[<>]/g, '') || '';
+    const message = data.get('message')?.slice(0, 3000).replace(/[<>]/g, '') || '';
+    const text = `Hello Rajesh, I'm ${name}.\n\nProject Type: ${type}\n${message}`;
     window.open(`https://wa.me/918277132686?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
     setSent(true);
   };
@@ -300,7 +308,8 @@ function ProjectDialog({ project, onClose }) {
   const enabled = useContext(MotionContext);
   const activeShot = project.type === 'render' ? project.renders[shot] : null;
   const embedType = activeShot?.video ? 'youtube' : activeShot?.drive ? 'drive' : project.type;
-  const embedMedia = activeShot?.video || activeShot?.drive?.match(/\/d\/([^/]+)/)?.[1] || project.media;
+  const rawEmbedMedia = activeShot?.video || activeShot?.drive?.match(/\/d\/([^/]+)/)?.[1] || project.media;
+  const embedMedia = sanitizeEmbedId(rawEmbedMedia, embedType);
   const isVideo = ['youtube', 'drive'].includes(embedType);
   const availableModes = [['layout', 'Schema'], ['solid', 'API Layer'], ['material', 'Wireframe'], ['lighting', 'Components'], ['final', 'Live Interface']].filter(([mode]) => activeShot?.[mode] && !(mode === 'solid' && activeShot.hideSolidMode));
   const effectiveMode = activeShot?.[renderMode] ? renderMode : availableModes[0]?.[0];
@@ -333,7 +342,7 @@ function ProjectDialog({ project, onClose }) {
     <motion.div ref={ref} className="project-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabIndex="-1" initial={enabled ? { y: 45, scale: 0.97 } : false} animate={{ y: 0, scale: 1 }} exit={{ y: 20, opacity: 0 }} transition={{ duration: 0.35, ease: EASE }}>
       <div className="dialog-heading"><span className="eyebrow">{project.category} {project.year && ` / ${project.year}`}</span><button onClick={onClose} className="icon-button" aria-label="Close project dialog"><X/></button></div>
       <div className={`dialog-media ${!isVideo ? 'still' : ''}`}>
-        {isVideo ? <>{!mediaLoaded && <div className="media-loading" role="status">{mediaFailed ? <><p>Preview could not be loaded. Open original source to view.</p><button className="outline-button" onClick={() => { setMediaFailed(false); setMediaLoaded(false); setRetried(v => v + 1); }}>Try again</button></> : <><span className={enabled ? 'loading-ring' : 'loading-ring paused'}/><p>Loading demoâ€¦</p></>}</div>}<iframe key={`${embedMedia}-${retried}`} src={embedType === 'youtube' ? `https://www.youtube-nocookie.com/embed/${embedMedia}?autoplay=1&rel=0` : `https://drive.google.com/file/d/${embedMedia}/preview`} title={project.title} width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen onLoad={() => { setMediaLoaded(true); setMediaFailed(false); }} onError={() => setMediaFailed(true)}/></> : <MediaImage src={rendered} alt={project.title} priority/>}
+        {isVideo ? <>{!mediaLoaded && <div className="media-loading" role="status">{mediaFailed ? <><p>Preview could not be loaded. Open original source to view.</p><button className="outline-button" onClick={() => { setMediaFailed(false); setMediaLoaded(false); setRetried(v => v + 1); }}>Try again</button></> : <><span className={enabled ? 'loading-ring' : 'loading-ring paused'}/><p>Loading demoâ€¦</p></>}</div>}<iframe key={`${embedMedia}-${retried}`} src={embedType === 'youtube' ? `https://www.youtube-nocookie.com/embed/${embedMedia}?autoplay=1&rel=0` : `https://drive.google.com/file/d/${embedMedia}/preview`} title={project.title} width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="no-referrer" allowFullScreen onLoad={() => { setMediaLoaded(true); setMediaFailed(false); }} onError={() => setMediaFailed(true)}/></> : <MediaImage src={rendered} alt={project.title} priority/>}
       </div>
       {project.type === 'render' && (availableModes.length > 0 || project.renders.length > 1) && <div className="render-controls"><div role="group" aria-label="Render stage">{availableModes.map(([mode, label]) => <button key={mode} className={effectiveMode === mode ? 'selected' : ''} onClick={() => setRenderMode(mode)} aria-pressed={effectiveMode === mode}>{label}</button>)}</div>{project.renders.length > 1 && <div className="shot-controls"><button className="icon-button" aria-label="Previous shot" onClick={() => changeShot((shot - 1 + project.renders.length) % project.renders.length)}><ChevronLeft/></button><span>SHOT {shot + 1} / {project.renders.length}</span><button className="icon-button" aria-label="Next shot" onClick={() => changeShot((shot + 1) % project.renders.length)}><ChevronRight/></button></div>}</div>}
       <div className="dialog-description"><div><h2 id="dialog-title">{project.title}</h2>{project.role && <span className="accent">{project.role}</span>}<p>{project.description}</p></div>{sourceUrl && <a className="outline-button" href={sourceUrl} target="_blank" rel="noopener noreferrer">{project.type === 'website' ? 'View on GitHub' : 'Open Source'}<ExternalLink size={15}/></a>}</div>
