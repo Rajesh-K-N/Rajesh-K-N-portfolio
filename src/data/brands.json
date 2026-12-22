@@ -1,0 +1,17 @@
+[
+  {"file":"react.svg","name":"React"},
+  {"file":"node.svg","name":"Node.js"},
+  {"file":"mongodb.svg","name":"MongoDB"},
+  {"file":"express.svg","name":"Express"},
+  {"file":"vite.svg","name":"Vite"},
+  {"file":"git.svg","name":"Git"},
+  {"file":"framer-motion.svg","name":"Framer Motion"},
+  {"file":"lucide.svg","name":"Lucide"},
+  {"file":"axios.svg","name":"Axios"},
+  {"file":"jwt.svg","name":"JWT"},
+  {"file":"rest-api.svg","name":"REST API"},
+  {"file":"typescript.svg","name":"TypeScript"},
+  {"file":"tailwind.svg","name":"Tailwind CSS"},
+  {"file":"mongoose.svg","name":"Mongoose"},
+  {"file":"react-dom.svg","name":"ReactDOM"}
+]

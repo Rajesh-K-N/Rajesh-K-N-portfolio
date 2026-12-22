@@ -1,0 +1,81 @@
+[
+  {
+    "title": "SHYAM: WOMEN'S HEALTH TRACKER",
+    "category": "Websites",
+    "role": "Full Stack Developer (Solo)",
+    "year": "2026",
+    "type": "website",
+    "media": "https://github.com/Rajesh-K-N",
+    "image": "./Asset/img/projects/shyam.svg",
+    "description": "End-to-end full-stack health tracking platform built with React, Vite, Tailwind CSS, Node.js, Express, and MongoDB. Features secure auth, menstrual cycle tracking with ovulation prediction, and pregnancy progress tracking with fetal milestones."
+  },
+  {
+    "title": "CHARITRA: GAMIFIED READING APP",
+    "category": "Websites",
+    "role": "Full Stack Developer",
+    "year": "2025",
+    "type": "website",
+    "media": "https://github.com/Rajesh-K-N",
+    "image": "./Asset/img/projects/charitra.svg",
+    "description": "Full-stack scripture & reading platform with JWT-based authentication. Users read texts page by page, earning points (1 per page), daily reading streaks, global leaderboard rank, and personal analytics."
+  },
+  {
+    "title": "FULL STACK ARCHITECTURE",
+    "category": "Full Stack",
+    "role": "System Designer & Engineer",
+    "year": "2026",
+    "type": "render",
+    "media": "FULL STACK ARCHITECTURE",
+    "image": "./Asset/img/breakdown/ui.svg",
+    "description": "Architectural breakdown from data schema to production frontend. Demonstrates how database schemas, REST endpoints, and React component trees connect into high-performance web systems.",
+    "renders": [
+      {
+        "layout": "./Asset/img/breakdown/schema.svg",
+        "solid": "./Asset/img/breakdown/schema.svg",
+        "material": "./Asset/img/breakdown/ui.svg",
+        "lighting": "./Asset/img/breakdown/ui.svg",
+        "final": "./Asset/img/breakdown/ui.svg"
+      }
+    ]
+  },
+  {
+    "title": "USR TRAVELS: TOURISM PLATFORM",
+    "category": "Commercial",
+    "role": "Frontend & Backend Developer",
+    "year": "2026",
+    "type": "website",
+    "media": "https://github.com/Rajesh-K-N",
+    "image": "./Asset/img/projects/usr-travels.svg",
+    "description": "Custom tourism booking and package discovery platform built for a family-run travel agency, featuring package showcase, inquiry workflows, and responsive layouts."
+  },
+  {
+    "title": "SARVA: FARMER MARKETPLACE",
+    "category": "Commercial",
+    "role": "Frontend & Database Architecture",
+    "year": "2025",
+    "type": "website",
+    "media": "https://github.com/Rajesh-K-N",
+    "image": "./Asset/img/projects/sarva.svg",
+    "description": "24-hour national hackathon (INFOTHON 4.0) project connecting farmers directly with consumers. Built responsive login, catalog views with AJAX, and optimized database queries."
+  },
+  {
+    "title": "JPMORGAN CHASE MICROSERVICE",
+    "category": "Backend",
+    "role": "Software Engineering Simulation",
+    "year": "2025",
+    "type": "website",
+    "media": "https://github.com/Rajesh-K-N",
+    "image": "./Asset/img/projects/jpmorgan.svg",
+    "description": "Built high-throughput REST microservices in Java with Spring Boot, Apache Kafka distributed event streaming, and Spring Data JPA."
+  },
+  {
+    "title": "WALMART ADVANCED HEAP ENGINE",
+    "category": "Backend",
+    "role": "Software Engineering Simulation",
+    "year": "2025",
+    "type": "website",
+    "media": "https://github.com/Rajesh-K-N",
+    "image": "./Asset/img/projects/walmart.svg",
+    "description": "Implemented a Power-of-Two Max Heap in Java and designed modular architecture using the Strategy design pattern with UML modeling."
+  }
+]

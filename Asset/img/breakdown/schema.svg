@@ -1,0 +1,35 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 680' width='1200' height='680'>
+  <rect width='1200' height='680' fill='#0e0b0c' />
+  <rect x='40' y='40' width='1120' height='600' rx='14' fill='#151011' stroke='#3d2428' stroke-width='2' />
+  <text x='80' y='100' fill='#ef4151' font-family='monospace' font-size='14' letter-spacing='2'>ARCHITECTURE SCHEMA</text>
+  <text x='80' y='145' fill='#f2efeb' font-family='sans-serif' font-size='32' font-weight='800'>BACKEND SCHEMA &amp; REST ENDPOINTS</text>
+  <text x='80' y='180' fill='#a09c9a' font-family='sans-serif' font-size='16'>MongoDB models, Express routers, JWT middleware pipeline</text>
+  
+  <g transform='translate(80, 220)'>
+    <rect width='320' height='360' rx='10' fill='#1f1518' stroke='#4d252b' />
+    <text x='30' y='50' fill='#ef4151' font-family='monospace' font-size='18' font-weight='700'>DATA MODELS</text>
+    <rect x='30' y='80' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='120' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='160' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='200' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='240' width='260' height='25' rx='4' fill='#2e1c20' />
+  </g>
+  <g transform='translate(440, 220)'>
+    <rect width='320' height='360' rx='10' fill='#1f1518' stroke='#4d252b' />
+    <text x='30' y='50' fill='#ef4151' font-family='monospace' font-size='18' font-weight='700'>CONTROLLER &amp; APIS</text>
+    <rect x='30' y='80' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='120' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='160' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='200' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='240' width='260' height='25' rx='4' fill='#2e1c20' />
+  </g>
+  <g transform='translate(800, 220)'>
+    <rect width='320' height='360' rx='10' fill='#1f1518' stroke='#4d252b' />
+    <text x='30' y='50' fill='#ef4151' font-family='monospace' font-size='18' font-weight='700'>REACT CLIENT UI</text>
+    <rect x='30' y='80' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='120' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='160' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='200' width='260' height='25' rx='4' fill='#2e1c20' />
+    <rect x='30' y='240' width='260' height='25' rx='4' fill='#2e1c20' />
+  </g>
+</svg>

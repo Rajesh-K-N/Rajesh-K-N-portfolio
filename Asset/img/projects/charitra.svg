@@ -1,0 +1,44 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 600' width='960' height='600'>
+  <defs>
+    <linearGradient id='bg' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' stop-color='#171213' />
+      <stop offset='100%' stop-color='#0a0808' />
+    </linearGradient>
+    <linearGradient id='accent' x1='0%' y1='0%' x2='100%' y2='0%'>
+      <stop offset='0%' stop-color='#ef4151' />
+      <stop offset='100%' stop-color='#ef4151' />
+    </linearGradient>
+  </defs>
+  <rect width='960' height='600' fill='url(#bg)' />
+  <rect x='30' y='30' width='900' height='540' rx='12' fill='none' stroke='#332225' stroke-width='1.5' />
+  
+  <!-- Browser header -->
+  <circle cx='60' cy='60' r='6' fill='#ef4151' opacity='0.8' />
+  <circle cx='80' cy='60' r='6' fill='#e5a93b' opacity='0.8' />
+  <circle cx='100' cy='60' r='6' fill='#48b871' opacity='0.8' />
+  <rect x='130' y='50' width='320' height='20' rx='4' fill='#241c1e' />
+  
+  <!-- Tag -->
+  <rect x='60' y='120' width='140' height='28' rx='4' fill='#2b1216' stroke='#6b1b24' />
+  <text x='130' y='139' fill='#ef4151' font-family='sans-serif' font-size='12' font-weight='700' text-anchor='middle'>REACT + NODE</text>
+  
+  <!-- Title &amp; Subtitle -->
+  <text x='60' y='210' fill='#f2efeb' font-family='sans-serif' font-size='38' font-weight='800'>CHARITRA: GAMIFIED READING APP</text>
+  <text x='60' y='255' fill='#a09c9a' font-family='sans-serif' font-size='18'>Scripture reading platform with JWT auth, daily streaks &amp; leaderboard</text>
+  
+  <!-- UI Mockup Wireframe -->
+  <rect x='60' y='310' width='260' height='210' rx='8' fill='#1b1416' stroke='#3d2227' />
+  <rect x='80' y='330' width='120' height='14' rx='3' fill='url(#accent)' />
+  <rect x='80' y='360' width='220' height='10' rx='3' fill='#2e2023' />
+  <rect x='80' y='380' width='180' height='10' rx='3' fill='#2e2023' />
+  <rect x='80' y='410' width='70' height='30' rx='4' fill='#ef4151' opacity='0.85' />
+  
+  <rect x='350' y='310' width='530' height='210' rx='8' fill='#150f11' stroke='#332024' />
+  <rect x='375' y='335' width='160' height='14' rx='3' fill='#47272d' />
+  <rect x='375' y='365' width='480' height='8' rx='3' fill='#25181b' />
+  <rect x='375' y='385' width='450' height='8' rx='3' fill='#25181b' />
+  <rect x='375' y='405' width='420' height='8' rx='3' fill='#25181b' />
+  <rect x='375' y='435' width='120' height='35' rx='6' fill='#251619' stroke='#5e1c25' />
+  <rect x='510' y='435' width='120' height='35' rx='6' fill='#251619' stroke='#5e1c25' />
+  <rect x='645' y='435' width='120' height='35' rx='6' fill='#251619' stroke='#5e1c25' />
+</svg>

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio-live",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["live_preview.js"],
+      "port": 4173
+    }
+  ]
+}

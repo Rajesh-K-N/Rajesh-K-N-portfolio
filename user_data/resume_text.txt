@@ -1,0 +1,107 @@
+
+
+
+RAJESH K N
+
+Full Stack Developer (MERN)
+
+Bengaluru, India | +91 8277132686 | rajeshkuliyakanda@gmail.com
+
+linkedin.com/in/rajesh-k-n-ba1a74322  |  github.com/Rajesh-K-N
+
+
+PROFESSIONAL SUMMARY
+
+MCA graduate (2026, CGPA 8.9) specializing in web development, with a four-month React internship and four web projects. Projects include a deployed MERN health tracker built solo, a MERN reading app with JWT authentication, and a PHP/MySQL marketplace built in a 24-hour hackathon. Comfortable connecting React front ends to REST APIs and working with MongoDB and MySQL. Looking for an entry-level full stack or front-end developer role.
+
+
+TECHNICAL SKILLS
+
+Languages: JavaScript, Python, Java, PHP, C, C++
+
+Front End: React.js, React Router, Context API, Hooks, Vite, HTML5, CSS3, Tailwind CSS, Framer Motion, AJAX
+
+Back End: Node.js, Express.js, REST APIs, JWT Authentication
+
+Databases: MongoDB (Mongoose), MySQL
+
+Tools: Git, GitHub, Postman, Vercel, Axios
+
+
+EXPERIENCE
+
+Junior Software Developer Intern, Edutainer (PAT Technologies Pvt. Ltd.)Feb 2026 – May 2026 | Bengaluru
+
+
+Built React.js applications using hooks (useState, useEffect), Context API, React Router, conditional rendering and form validation.
+
+
+Connected components to REST APIs with fetch and axios to load and display dynamic data.
+
+
+Practiced Python fundamentals (data structures, functions, exception handling, file handling) through mini projects and coding exercises.
+
+
+Completed 14 assignments and 20+ technical quizzes as part of the internship’s structured evaluation.
+
+
+PROJECTS
+
+Shyam – Women’s Health TrackerMCA Mini Project | React, Vite, Tailwind CSS, Node.js, Express, MongoDB
+
+
+Designed and built a full-stack health tracker on my own and deployed it end to end.
+
+
+Added password-based login and a dashboard that shows cycle stage and next period date from the user’s last period date and cycle length.
+
+
+Built a pregnancy mode that tracks weeks pregnant and shows fetal development for each stage.
+
+Charitra – Gamified Reading AppMCA Mini Project | React, Node.js, Express, MongoDB
+
+
+Built a full-stack scripture reading app with JWT-based authentication, where users choose the Ramayana or the Bhagavad Gita and read it page by page.
+
+
+Added points (1 per page), daily streaks, a leaderboard, and a stats view showing pages read, streak, points and rank.
+
+USR Travels – Tours and Travel WebsiteMCA Internship Project (in progress)
+
+
+Building a website for a family-run travel business where the owner uploads tourism packages and visitors browse them and get in touch.
+
+Sarva – Farmer-to-Buyer MarketplaceINFOTHON 4.0 Hackathon | PHP, MySQL, AJAX
+
+
+Built a marketplace where farmers list products and buyers purchase them, as part of a four-member team in a 24-hour national-level hackathon.
+
+
+Worked mainly on the front end, including the login page and page design, and helped fix a database issue that kept some products from showing on the page.
+
+
+CERTIFICATIONS
+
+
+JPMorgan Chase &amp; Co. Software Engineering Job Simulation (Forage): built a REST microservice with Spring Boot, Kafka and JPA.
+
+
+Walmart USA Advanced Software Engineering Job Simulation (Forage): implemented a Power of Two Max Heap in Java and designed UML diagrams using the Strategy pattern.
+
+
+Oracle Database Administration: Zero to Hero, L&amp;T EduTech. CODE RED ’25 National Level Hackathon: Round 1 qualifier.
+
+
+EDUCATION
+
+Master of Computer Applications (MCA), Web DevelopmentDec 2024 – Jul 2026
+
+Bangalore Institute of Technology, Bengaluru | CGPA: 8.9
+
+
+Co-author, “AI and its Impact on Human Emotion,” IJARCCE, July 2026.
+
+Bachelor of Computer Applications (BCA)Nov 2021 – Jul 2024
+
+Field Marshal K.M. Cariappa College, Mangalore University, Madikeri | CGPA: 7.54
+
