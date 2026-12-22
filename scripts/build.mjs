@@ -43,6 +43,9 @@ copyDirRecursive('Asset/img', 'Asset/dist/img');
 // Copy entire svg directory (brand logos)
 copyDirRecursive('Asset/svg', 'Asset/dist/svg');
 
+// Copy cv directory (resume PDF)
+copyDirRecursive('Asset/cv', 'Asset/dist/Asset/cv');
+
 let html = readFileSync('index.html', 'utf8');
 html = html
   .replace('./Asset/dist/app.css', './app.css')
